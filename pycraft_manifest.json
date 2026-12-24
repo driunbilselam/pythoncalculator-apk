@@ -1,0 +1,11 @@
+{
+  "appName": "python calculator",
+  "packageName": "com.pycraft.pythoncalculator",
+  "description": "ZIP থেকে ইমপোর্ট করা (2 ফাইল)",
+  "category": "console",
+  "accentHex": "#58A6FF",
+  "iconKey": "code",
+  "version": "1.0.0",
+  "entryPoint": "calculator.py",
+  "files": ["calculator.py", "README.md"]
+}
